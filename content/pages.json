@@ -1,0 +1,337 @@
+[
+  {
+    "path": "/",
+    "title": "Home",
+    "group": "core"
+  },
+  {
+    "path": "/services/",
+    "title": "Services",
+    "group": "core"
+  },
+  {
+    "path": "/areas/",
+    "title": "Areas",
+    "group": "core"
+  },
+  {
+    "path": "/services/ecu-remapping-manchester/",
+    "title": "ECU Remapping Manchester",
+    "group": "service"
+  },
+  {
+    "path": "/services/stage-1-remapping-manchester/",
+    "title": "Stage 1 Remapping Manchester",
+    "group": "service"
+  },
+  {
+    "path": "/services/stage-2-remapping-manchester/",
+    "title": "Stage 2 Remapping Manchester",
+    "group": "service"
+  },
+  {
+    "path": "/services/economy-remapping-manchester/",
+    "title": "Economy Remapping Manchester",
+    "group": "service"
+  },
+  {
+    "path": "/services/van-remapping-manchester/",
+    "title": "Van Remapping Manchester",
+    "group": "service"
+  },
+  {
+    "path": "/services/dpf-cleaning-manchester/",
+    "title": "DPF Cleaning Manchester",
+    "group": "service"
+  },
+  {
+    "path": "/services/dpf-egr-adblue-manchester/",
+    "title": "DPF, EGR & AdBlue Manchester",
+    "group": "service"
+  },
+  {
+    "path": "/services/gearbox-tuning-manchester/",
+    "title": "Gearbox Tuning Manchester",
+    "group": "service"
+  },
+  {
+    "path": "/services/car-diagnostics-manchester/",
+    "title": "Car Diagnostics Manchester",
+    "group": "service"
+  },
+  {
+    "path": "/services/car-remapping-manchester/",
+    "title": "Car Remapping Manchester",
+    "group": "service"
+  },
+  {
+    "path": "/areas/car-remapping-greater-manchester/",
+    "title": "Car Remapping Greater Manchester",
+    "group": "region-hub"
+  },
+  {
+    "path": "/areas/car-remapping-cheshire/",
+    "title": "Car Remapping Cheshire",
+    "group": "region-hub"
+  },
+  {
+    "path": "/areas/car-remapping-lancashire-north-west/",
+    "title": "Car Remapping Lancashire & North West",
+    "group": "region-hub"
+  },
+  {
+    "path": "/areas/car-remapping-stockport/",
+    "title": "Car Remapping Stockport",
+    "group": "area"
+  },
+  {
+    "path": "/areas/car-remapping-salford/",
+    "title": "Car Remapping Salford",
+    "group": "area"
+  },
+  {
+    "path": "/areas/car-remapping-bolton/",
+    "title": "Car Remapping Bolton",
+    "group": "area"
+  },
+  {
+    "path": "/areas/car-remapping-bury/",
+    "title": "Car Remapping Bury",
+    "group": "area"
+  },
+  {
+    "path": "/areas/car-remapping-oldham/",
+    "title": "Car Remapping Oldham",
+    "group": "area"
+  },
+  {
+    "path": "/areas/car-remapping-rochdale/",
+    "title": "Car Remapping Rochdale",
+    "group": "area"
+  },
+  {
+    "path": "/areas/car-remapping-wigan/",
+    "title": "Car Remapping Wigan",
+    "group": "area"
+  },
+  {
+    "path": "/areas/car-remapping-tameside/",
+    "title": "Car Remapping Tameside",
+    "group": "area"
+  },
+  {
+    "path": "/areas/car-remapping-trafford/",
+    "title": "Car Remapping Trafford",
+    "group": "area"
+  },
+  {
+    "path": "/areas/car-remapping-altrincham/",
+    "title": "Car Remapping Altrincham",
+    "group": "area"
+  },
+  {
+    "path": "/areas/car-remapping-sale/",
+    "title": "Car Remapping Sale",
+    "group": "area"
+  },
+  {
+    "path": "/areas/car-remapping-cheadle/",
+    "title": "Car Remapping Cheadle",
+    "group": "area"
+  },
+  {
+    "path": "/areas/car-remapping-wythenshawe/",
+    "title": "Car Remapping Wythenshawe",
+    "group": "area"
+  },
+  {
+    "path": "/areas/car-remapping-hyde/",
+    "title": "Car Remapping Hyde",
+    "group": "area"
+  },
+  {
+    "path": "/areas/car-remapping-leigh/",
+    "title": "Car Remapping Leigh",
+    "group": "area"
+  },
+  {
+    "path": "/areas/car-remapping-ashton-under-lyne/",
+    "title": "Car Remapping Ashton-under-Lyne",
+    "group": "area"
+  },
+  {
+    "path": "/areas/car-remapping-eccles/",
+    "title": "Car Remapping Eccles",
+    "group": "area"
+  },
+  {
+    "path": "/areas/car-remapping-swinton/",
+    "title": "Car Remapping Swinton",
+    "group": "area"
+  },
+  {
+    "path": "/areas/car-remapping-prestwich/",
+    "title": "Car Remapping Prestwich",
+    "group": "area"
+  },
+  {
+    "path": "/areas/car-remapping-whitefield/",
+    "title": "Car Remapping Whitefield",
+    "group": "area"
+  },
+  {
+    "path": "/areas/car-remapping-radcliffe/",
+    "title": "Car Remapping Radcliffe",
+    "group": "area"
+  },
+  {
+    "path": "/areas/car-remapping-farnworth/",
+    "title": "Car Remapping Farnworth",
+    "group": "area"
+  },
+  {
+    "path": "/areas/car-remapping-walkden/",
+    "title": "Car Remapping Walkden",
+    "group": "area"
+  },
+  {
+    "path": "/areas/car-remapping-droylsden/",
+    "title": "Car Remapping Droylsden",
+    "group": "area"
+  },
+  {
+    "path": "/areas/car-remapping-denton/",
+    "title": "Car Remapping Denton",
+    "group": "area"
+  },
+  {
+    "path": "/areas/car-remapping-stretford/",
+    "title": "Car Remapping Stretford",
+    "group": "area"
+  },
+  {
+    "path": "/areas/car-remapping-urmston/",
+    "title": "Car Remapping Urmston",
+    "group": "area"
+  },
+  {
+    "path": "/areas/car-remapping-middleton/",
+    "title": "Car Remapping Middleton",
+    "group": "area"
+  },
+  {
+    "path": "/areas/car-remapping-heywood/",
+    "title": "Car Remapping Heywood",
+    "group": "area"
+  },
+  {
+    "path": "/areas/car-remapping-chadderton/",
+    "title": "Car Remapping Chadderton",
+    "group": "area"
+  },
+  {
+    "path": "/areas/car-remapping-failsworth/",
+    "title": "Car Remapping Failsworth",
+    "group": "area"
+  },
+  {
+    "path": "/areas/car-remapping-stalybridge/",
+    "title": "Car Remapping Stalybridge",
+    "group": "area"
+  },
+  {
+    "path": "/areas/car-remapping-dukinfield/",
+    "title": "Car Remapping Dukinfield",
+    "group": "area"
+  },
+  {
+    "path": "/areas/car-remapping-marple/",
+    "title": "Car Remapping Marple",
+    "group": "area"
+  },
+  {
+    "path": "/areas/car-remapping-bramhall/",
+    "title": "Car Remapping Bramhall",
+    "group": "area"
+  },
+  {
+    "path": "/areas/car-remapping-hazel-grove/",
+    "title": "Car Remapping Hazel Grove",
+    "group": "area"
+  },
+  {
+    "path": "/areas/car-remapping-wilmslow/",
+    "title": "Car Remapping Wilmslow",
+    "group": "area"
+  },
+  {
+    "path": "/areas/car-remapping-macclesfield/",
+    "title": "Car Remapping Macclesfield",
+    "group": "area"
+  },
+  {
+    "path": "/areas/car-remapping-knutsford/",
+    "title": "Car Remapping Knutsford",
+    "group": "area"
+  },
+  {
+    "path": "/areas/car-remapping-northwich/",
+    "title": "Car Remapping Northwich",
+    "group": "area"
+  },
+  {
+    "path": "/areas/car-remapping-warrington/",
+    "title": "Car Remapping Warrington",
+    "group": "area"
+  },
+  {
+    "path": "/areas/car-remapping-glossop/",
+    "title": "Car Remapping Glossop",
+    "group": "area"
+  },
+  {
+    "path": "/areas/car-remapping-manchester/",
+    "title": "Car Remapping Manchester",
+    "group": "area"
+  },
+  {
+    "path": "/testimonials/",
+    "title": "Testimonials",
+    "group": "core"
+  },
+  {
+    "path": "/contact/",
+    "title": "Contact",
+    "group": "core"
+  },
+  {
+    "path": "/about/",
+    "title": "About",
+    "group": "core"
+  },
+  {
+    "path": "/blog/",
+    "title": "Blog",
+    "group": "core"
+  },
+  {
+    "path": "/blog/dpf-cleaning-vs-removal/",
+    "title": "DPF Cleaning vs Removal",
+    "group": "core"
+  },
+  {
+    "path": "/thank-you/",
+    "title": "Thank You",
+    "group": "core"
+  },
+  {
+    "path": "/privacy-policy/",
+    "title": "Privacy Policy",
+    "group": "core"
+  },
+  {
+    "path": "/terms-of-service/",
+    "title": "Terms of Service",
+    "group": "core"
+  }
+]
