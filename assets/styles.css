@@ -223,6 +223,11 @@ h1,h2,h3,h4{font-family:var(--f-head);text-transform:uppercase;line-height:1.05;
 .foot-bottom{display:flex;justify-content:space-between;align-items:center;border-top:1px solid var(--line);padding-top:22px;flex-wrap:wrap;gap:12px;font-size:13px;color:var(--muted)}
 .foot-bottom .links{display:flex;gap:18px}
 .foot-bottom a:hover{color:var(--gold)}
+.foot-credit{display:flex;align-items:center;justify-content:center;gap:7px;margin-top:16px;font-size:12px;color:#6b736a;letter-spacing:.2px}
+.foot-credit svg{width:14px;height:14px;flex:none}
+.foot-credit a{color:var(--gold);font-weight:600}
+.foot-credit a:hover{color:var(--gold-d)}
+
 
 /* ---- WhatsApp float ---- */
 .wa-float{position:fixed;right:20px;bottom:20px;z-index:100;width:58px;height:58px;border-radius:50%;background:var(--wa);display:grid;place-items:center;box-shadow:0 10px 30px rgba(37,211,102,.45);transition:transform .2s}
